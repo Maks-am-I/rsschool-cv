@@ -13,7 +13,19 @@ I enjoy learning new technologies, solving problems, and applying my knowledge t
 
 I have developed websites and web applications using HTML, CSS, and vanilla JavaScript, as well as the Django framework. I also have experience working with WordPress.
 
-My projects include websites for psychologists and a catering manager, as well as several landing pages.
+My projects include websites for:
+ - psychologists (https://github.com/Maks-am-I/elena-psychologist-from-Rome);
+ - a catering manager (https://github.com/Maks-am-I/marinaBr);
+</br>
+and  as well as several landing pages.
+
+## Code
+
+```
+function multiply(a, b){
+  return a * b
+}
+```
 
 ## Education
 
