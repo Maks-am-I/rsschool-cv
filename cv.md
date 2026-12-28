@@ -1,5 +1,7 @@
 # Maksim Lapshin
 
+![alt text](Иллюстрация.png)
+
 ## About Me:
 My long-term goal is to build a career in web development that allows me to work from anywhere in the world.
 
